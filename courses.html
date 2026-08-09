@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الدورات والمناهج التعليمية | منصة قيصر CAESAR</title>
+  <meta name="description" content="استكشف جميع كورسات مادة الرياضيات والمواد العلمية لطلاب الثانوية العامة والإعدادية بمصر، مقسمة حسب الصف الدراسي.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="لوجو منصة قيصر" class="nav-logo">
+        <span class="brand-name">CAESAR</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html" class="active">الدورات والمناهج</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-primary">دخول الطلاب</a>
+      </div>
+
+      <button class="mobile-toggle" onclick="toggleMenu()" aria-label="القائمة">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <section class="section" style="padding-top: 140px; padding-bottom: 40px; background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.1) 0%, transparent 70%);">
+    <div class="container text-center" style="text-align: center;">
+      <div class="badge-egypt">
+        <i class="fa-solid fa-book-bookmark"></i> دليل الكورسات والمناهج الرسمية
+      </div>
+      <h1 style="font-size: 2.8rem; font-weight: 900; margin-bottom: 15px;">دورات ومناهج <span style="background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">وزارة التربية والتعليم</span></h1>
+      <p style="color: var(--text-muted); font-size: 1.1rem; max-width: 700px; margin: 0 auto;">
+        تصفح جميع الكورسات والمجموعات المتاحة لصفوف الثانوية العامة والمرحلة الإعدادية واشترك بسهولة.
+      </p>
+    </div>
+  </section>
+
+  <!-- SEARCH & FILTER SECTION -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="filter-section">
+        <div class="filter-grid">
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="ابحث عن اسم الدرس أو الكورس أو الفرع (مثل: التفاضل، الاستاتيكا)...">
+          </div>
+          <div class="filter-select">
+            <select>
+              <option value="">جميع الصفوف الدراسية</option>
+              <option value="3sec">الصف الثالث الثانوي (الثانوية العامة)</option>
+              <option value="2sec">الصف الثاني الثانوي</option>
+              <option value="1sec">الصف الأول الثانوي</option>
+              <option value="prep">المرحلة الإعدادية</option>
+            </select>
+          </div>
+          <div class="filter-select">
+            <select>
+              <option value="">الفرع / التخصص</option>
+              <option value="pure">الرياضيات البحتة</option>
+              <option value="applied">الرياضيات التطبيقية (الميكانيكا)</option>
+              <option value="physics">الفيزياء والعلوم</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- COURSES GRID -->
+      <div class="courses-grid">
+        <!-- COURSE 1 -->
+        <div class="course-card">
+          <div class="course-thumb">
+            <img src="images/math_book.png" alt="كورس التفاضل والتكامل">
+            <span class="course-grade-badge">الصف الثالث الثانوي</span>
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-solid fa-clock"></i> 24 ساعة شرح</span>
+              <span><i class="fa-solid fa-star" style="color: var(--primary-gold);"></i> 4.9 (1.4k)</span>
+            </div>
+            <h3 class="course-title">التفاضل والتكامل - منهج كتاب الوزارة الرسمي</h3>
+            <p class="course-desc">شرح كامل للاشتقاق الضمني والمشتقات العليا وتطبيقات المعدلات الزمنية وحل امتحانات السنوات السابقة.</p>
+            <div class="course-footer">
+              <div class="course-price">350 <span>جنيه</span></div>
+              <a href="contact.html" class="btn btn-primary">اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COURSE 2 -->
+        <div class="course-card">
+          <div class="course-thumb">
+            <img src="images/math_book.png" alt="كورس الجبر والهندسة الفراغية">
+            <span class="course-grade-badge">الصف الثالث الثانوي</span>
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-solid fa-clock"></i> 20 ساعة شرح</span>
+              <span><i class="fa-solid fa-star" style="color: var(--primary-gold);"></i> 4.95 (980)</span>
+            </div>
+            <h3 class="course-title">الجبر والهندسة الفراغية ثلاثية الأبعاد</h3>
+            <p class="course-desc">شرح نظرية ذات الحدين، التباديل والتوفيق، المحددات، والمستويات في الفراغ بشكل تبسطي حديق.</p>
+            <div class="course-footer">
+              <div class="course-price">300 <span>جنيه</span></div>
+              <a href="contact.html" class="btn btn-primary">اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COURSE 3 -->
+        <div class="course-card">
+          <div class="course-thumb">
+            <img src="images/student.png" alt="كورس الاستاتيكا والديناميكا">
+            <span class="course-grade-badge">الصف الثالث الثانوي</span>
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-solid fa-clock"></i> 28 ساعة شرح</span>
+              <span><i class="fa-solid fa-star" style="color: var(--primary-gold);"></i> 4.88 (1.1k)</span>
+            </div>
+            <h3 class="course-title">الرياضيات التطبيقية: معسكر الاستاتيكا والديناميكا</h3>
+            <p class="course-desc">احتراف الاحتكاك، العزوم، مركز الثقل، وقوانين نيوتن في الحركة الشاملة لجميع أفكار امتحانات الوزارة.</p>
+            <div class="course-footer">
+              <div class="course-price">350 <span>جنيه</span></div>
+              <a href="contact.html" class="btn btn-primary">اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COURSE 4 -->
+        <div class="course-card">
+          <div class="course-thumb">
+            <img src="images/math_book.png" alt="كورس الصف الثاني الثانوي">
+            <span class="course-grade-badge">الصف الثاني الثانوي</span>
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-solid fa-clock"></i> 18 ساعة شرح</span>
+              <span><i class="fa-solid fa-star" style="color: var(--primary-gold);"></i> 4.8 (520)</span>
+            </div>
+            <h3 class="course-title">رياضيات 2 ثانوي - الترم الأول والثاني</h3>
+            <p class="course-desc">شرح الدوال، اللوجارتمات، المتتابعات، وحساب المثلثات للتحضير القوي لدخول مرحلة الثانوية العامة.</p>
+            <div class="course-footer">
+              <div class="course-price">250 <span>جنيه</span></div>
+              <a href="contact.html" class="btn btn-primary">اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COURSE 5 -->
+        <div class="course-card">
+          <div class="course-thumb">
+            <img src="images/student.png" alt="كورس الصف الأول الثانوي">
+            <span class="course-grade-badge">الصف الأول الثانوي</span>
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-solid fa-clock"></i> 16 ساعة شرح</span>
+              <span><i class="fa-solid fa-star" style="color: var(--primary-gold);"></i> 4.9 (410)</span>
+            </div>
+            <h3 class="course-title">أساسيات الرياضيات والفيزياء لـ 1 ثانوي</h3>
+            <p class="course-desc">الانتقال السلس من الإعدادية إلى الثانوية، التدريب على أسئلة التابلت والمنظومة الجديدة.</p>
+            <div class="course-footer">
+              <div class="course-price">220 <span>جنيه</span></div>
+              <a href="contact.html" class="btn btn-primary">اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- COURSE 6 -->
+        <div class="course-card">
+          <div class="course-thumb">
+            <img src="images/math_book.png" alt="كورس التاسيس الشامل">
+            <span class="course-grade-badge">تأسيس شامل</span>
+          </div>
+          <div class="course-content">
+            <div class="course-meta">
+              <span><i class="fa-solid fa-clock"></i> 12 ساعة مكثفة</span>
+              <span><i class="fa-solid fa-star" style="color: var(--primary-gold);"></i> 5.0 (890)</span>
+            </div>
+            <h3 class="course-title">كورس التاسيس الرياضي الشامل من الصفر</h3>
+            <p class="course-desc">كورس مخصص لمعالجة الفجوات الرياضية، المهارات الأساسية في الجبر والهندسة، والتحليل Math Skills.</p>
+            <div class="course-footer">
+              <div class="course-price">200 <span>جنيه</span></div>
+              <a href="contact.html" class="btn btn-primary">اشترك الآن</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="nav-brand">
+            <img src="images/logo.png" alt="لوجو منصة قيصر" class="nav-logo">
+            <span class="brand-name">CAESAR</span>
+          </a>
+          <p>
+            منصة قيصر التعليمية هي المنصة الرائدة في جمهورية مصر العربية لبناء وتأسيس طلاب الثانوية العامة في مادة الرياضيات والمواد العلمية وفقًا لمعايير وزارة التربية والتعليم.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="index.html">الصفحة الرئيسية</a></li>
+            <li><a href="courses.html">الدورات والمناهج</a></li>
+            <li><a href="contact.html">تواصل معنا والدعم</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>المراحل التعليمية</h4>
+          <ul>
+            <li><a href="courses.html">الثانوية العامة (الصف الثالث)</a></li>
+            <li><a href="courses.html">الصف الثاني الثانوي</a></li>
+            <li><a href="courses.html">الصف الأول الثانوي</a></li>
+            <li><a href="courses.html">تأسيس المرحلة الإعدادية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>تواصل معنا</h4>
+          <ul>
+            <li><a href="tel:01070050391"><i class="fa-solid fa-phone" style="color: var(--primary-gold);"></i> 01070050391</a></li>
+            <li><a href="https://wa.me/201070050391" target="_blank"><i class="fa-brands fa-whatsapp" style="color: #25D366;"></i> 01070050391 (واتساب)</a></li>
+            <li><i class="fa-solid fa-envelope" style="color: var(--primary-gold);"></i> support@caesar-edu.eg</li>
+            <li><i class="fa-solid fa-location-dot" style="color: var(--primary-gold);"></i> القاهرة، جمهورية مصر العربية</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © 2026 لمنصة قيصر التعليمية (CAESAR Education Platform).</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/201070050391" target="_blank" class="whatsapp-float" aria-label="تواصل عبر الواتساب">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="tooltip">تواصل مع القيصر عبر الواتساب</span>
+  </a>
+
+  <script>
+    function toggleMenu() {
+      const navLinks = document.getElementById('navLinks');
+      navLinks.classList.toggle('active');
+    }
+  </script>
+</body>
+</html>
